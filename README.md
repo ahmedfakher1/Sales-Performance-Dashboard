@@ -1,4 +1,4 @@
-# Sales Performance Dashboard
+# Retail Sales Performance Dashboard
 
 ## overview
 
