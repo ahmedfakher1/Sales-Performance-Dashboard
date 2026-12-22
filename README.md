@@ -1,36 +1,35 @@
 # Sales Performance Dashboard
 
-## overview
+A one-page Power BI report for a chain of 50 toy stores: 829,262 transactions from January 2022 to September 2023.
 
-an interactive sales performance dashboard built with power bi to analyze sales, revenue, profit, product performance, store locations, and yearly revenue trends.
+![Dashboard](Dashboard.png)
 
-## key metrics
+## Key figures
 
-- total units sold: 1m
-- total revenue: 14.44m
-- total profit: 4.01m
-- profit margin: 27.8%
+| Metric | Value |
+| --- | --- |
+| Total revenue | $14.44M |
+| Total profit | $4.01M |
+| Profit margin | 27.8% |
+| Units sold | 1.09M |
 
-## dashboard features
+## What the data says
 
-- revenue by category
-- sales distribution by store location
-- top 5 products by revenue
-- revenue vs profit analysis
-- revenue trend by month
-- store location filter
-- product name filter
+* **The best seller is not the best earner.** Lego Bricks lead on revenue ($2.39M) with a 12.5% margin. Colorbuds sell $1.56M and earn $835K in profit, a 53% margin.
+* **Electronics earn far above their size:** 16% of revenue and 25% of profit.
+* **Downtown brings in 57% of revenue ($8.22M), and has 29 of the 50 stores.** Per store, airport locations earn the most, about $430K each against $283K downtown.
+* **The first nine months of 2023 grew 30.9% over 2022.**
 
-## key insights
+## Reading the charts correctly
 
-- toys generated the highest revenue among the displayed categories at 5.1m.
-- lego bricks were the top product by revenue at 2.4m.
-- downtown stores represented the largest share of location sales at 57.91%.
-- revenue reached around 1.5m during several months before declining toward the end of the year.
-- the dashboard provides a clear comparison between revenue and profit across products.
+* The monthly chart adds up both years. The data ends in September 2023, so October to December hold 2022 only. The drop in October is not real.
+* The location chart counts transactions, which is why downtown shows 57.91% there and 56.9% by revenue.
 
-## tools
+## Files
 
-- power bi
-- data visualization
-- interactive dashboards
+* `Sales Dashboard.pbix`: the Power BI report
+* `dataset.xlsx`: sales, products, stores and dates
+
+## Tools
+
+Power BI, Power Query, DAX, data modeling
